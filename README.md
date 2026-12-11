@@ -2,8 +2,9 @@
 
 **Asignatura:** Introducción a Blockchain  
 **Institución:** Universidad Católica del Maule (UCM)  
+**Carrera:** Ingeniería en Ejecución en computación e informática  
 **Autor:** Andrés Luna  
-**Stack Tecnológico:** Solidity `0.8.24` + Hardhat `2.22.x` + TypeScript + Ethers.js `v6` + Chai  
+**Stack Tecnológico:** Solidity 0.8.24 + Hardhat 2.22.x + TypeScript + Ethers.js v6 + Chai  
 **Entorno:** 100% Local (Hardhat Network / Localhost). Sin frontend, sin redes externas.
 
 ---
@@ -111,18 +112,3 @@ npx hardhat test
 9. **Aislamiento entre cuentas:** Demuestra que la cuenta A y la cuenta B gestionan fichas independientes sin interferencias ni mezcla de datos.
 10. **Seguridad adicional:** Comprueba que un tercero sin ficha no puede invocar modificaciones sobre otras cuentas.
 
----
-
-## 6. Empaquetado para Entrega (LMS)
-
-Para empaquetar el proyecto excluyendo dependencias, temporales y compilados:
-
-En Linux / macOS (Bash):
-```bash
-zip -r evaluacion3-ficha-clinica.zip . -x "node_modules/*" "artifacts/*" "cache/*" "typechain-types/*" ".git/*" ".env*" "*.log" ".DS_Store" "deployed-address.json"
-```
-
-En Windows (PowerShell):
-```powershell
-Compress-Archive -Path contracts, test, scripts, package.json, package-lock.json, hardhat.config.ts, tsconfig.json, .gitignore, README.md -DestinationPath evaluacion3-ficha-clinica.zip
-```
