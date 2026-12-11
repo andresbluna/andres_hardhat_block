@@ -3,6 +3,7 @@
 **Asignatura:** Introducción a Blockchain  
 **Institución:** Universidad Católica del Maule (UCM)  
 **Carrera:** Ingeniería en Ejecución en computación e informática  
+**Profesor:** Jerman Espíndola  
 **Autor:** Andrés Luna  
 **Stack Tecnológico:** Solidity 0.8.24 + Hardhat 2.22.x + TypeScript + Ethers.js v6 + Chai  
 **Entorno:** 100% Local (Hardhat Network / Localhost). Sin frontend, sin redes externas.
