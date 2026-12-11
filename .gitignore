@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+package-lock.json.bak
+
+# Hardhat build & cache
+artifacts/
+cache/
+typechain-types/
+types/
+dist/
+
+# Test & coverage
+coverage/
+coverage.json
+.gas-snapshot
+snapshots/
+
+# Environment & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# OS / Editor files
+.DS_Store
+.idea/
+.vscode/
