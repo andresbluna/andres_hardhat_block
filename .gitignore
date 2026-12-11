@@ -20,6 +20,10 @@ snapshots/
 .env.*
 !.env.example
 *.log
+deployed-address.json
+
+# Archives & Deliverables
+*.zip
 
 # OS / Editor files
 .DS_Store
